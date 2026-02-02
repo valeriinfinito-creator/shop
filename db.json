@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@shop.com",
+      "password": "123",
+      "name": "Admin Principal",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@shop.com",
+      "password": "123",
+      "name": "Juan Perez",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 15 Pro",
+      "price": 999,
+      "category": "Tech",
+      "image": "📱"
+    },
+    {
+      "id": "2",
+      "name": "MacBook Air M2",
+      "price": 1200,
+      "category": "Tech",
+      "image": "💻"
+    },
+    {
+      "id": "3",
+      "name": "Sony Headphones",
+      "price": 350,
+      "category": "Audio",
+      "image": "🎧"
+    },
+    {
+      "id": "4",
+      "name": "Apple Watch",
+      "price": 400,
+      "category": "Tech",
+      "image": "⌚"
+    }
+  ],
+  "orders": [
+    {
+      "id": "de19",
+      "userId": "2",
+      "customerName": "Juan Perez",
+      "date": "2026-02-02T02:02:33.912Z",
+      "status": "pending",
+      "items": [
+        {
+          "id": 3,
+          "name": "Sony Headphones",
+          "price": 350,
+          "quantity": 1
+        }
+      ],
+      "total": 350
+    },
+    {
+      "id": "e0b3",
+      "userId": "2",
+      "customerName": "Juan Perez",
+      "date": "2026-02-02T02:02:48.661Z",
+      "status": "pending",
+      "items": [
+        {
+          "id": 2,
+          "name": "MacBook Air M2",
+          "price": 1200,
+          "quantity": 1
+        }
+      ],
+      "total": 1200
+    },
+    {
+      "id": "6152",
+      "userId": "2",
+      "customerName": "Juan Perez",
+      "date": "2026-02-02T02:36:17.302Z",
+      "status": "delivered",
+      "items": [
+        {
+          "id": "2",
+          "name": "MacBook Air M2",
+          "price": 1200,
+          "quantity": 1
+        }
+      ],
+      "total": 1200
+    }
+  ]
+}
